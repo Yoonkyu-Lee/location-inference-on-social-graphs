@@ -1,0 +1,2 @@
+# Core CLI workflow uses only the Python standard library.
+# Optional plotting support for plot.py can be installed separately.
